@@ -1,0 +1,6 @@
+{
+  "name": "PYE – COMPUTER SCIENCE",
+  "description": "Centre de formation professionnelle en informatique à Goma (RDC) : Design Graphique, Collecte & Analyse de Données, Bureautique, Réseaux & Cybersécurité avec certificats vérifiables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
